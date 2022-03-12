@@ -20,3 +20,5 @@ dialogue = new Dialogue.Builder()
 	.build();
 ```
 We've made a simple dialogue that asks the player what their age is.
+
+Now that you've created the dialogue, it's time to actual start the dialogue. Here's how you do it: `DialogueAPI.startDialogue(player, dialogue);`
