@@ -40,7 +40,7 @@ Dialogue dialogue = new Dialogue.Builder()
 		sender.sendMessage(ChatColor.BLUE + "This message is sent when the dialogue ends!");
 	})
 	.setEscapeSequence("exit")
-	.build();
+.build();
 ```
 
 To see what some of these methods mean or do, take a look at the source code. Everything is heavily document!
