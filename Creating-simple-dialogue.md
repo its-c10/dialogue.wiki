@@ -17,7 +17,8 @@ dialogue = new Dialogue.Builder()
 	.setEndAction(cause -> {
 		sender.sendMessage(ChatColor.BLUE + "This message is sent when the dialogue ends!");
 	})
-	.build();
+        .setRepeatPrompt(false)
+.build();
 ```
 We've made a simple dialogue that asks the player what their age is.
 
