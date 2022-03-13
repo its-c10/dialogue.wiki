@@ -6,11 +6,11 @@ Dialogue dialogue = new Dialogue.Builder()
 		new Prompt.Builder()
 			.setType(PromptInputType.LETTERS)
 			.setText("&eWhat is the nearest planet to the sun?")
-			.setOnReceiveInputAction( input -> {
+			.setOnReceiveInputAction( (responder, input) -> {
 				if(input.equalsIgnoreCase("Mercury")){
-					sender.sendMessage(ChatColor.GREEN + "Your answer is correct!");
+					responder.sendMessage(ChatColor.GREEN + "Your answer is correct!");
 				}else{
-					sender.sendMessage(ChatColor.RED + "Incorrect!");
+					responder.sendMessage(ChatColor.RED + "Incorrect!");
 				}
 			})
 			// This method allows you to introduce your own validation for input.
@@ -27,7 +27,7 @@ Dialogue dialogue = new Dialogue.Builder()
 		new Prompt.Builder()
 			.setType(PromptInputType.INTEGER)
 			.setText("&eHow many inches are in a foot?")
-			.setOnReceiveInputAction(input -> {
+			.setOnReceiveInputAction( (responder, input) -> {
 				int number = Integer.parseInt(input);
 				if(number == 12){
 					sender.sendMessage(ChatColor.GREEN + "Your answer is correct!");
