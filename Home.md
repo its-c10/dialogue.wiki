@@ -1,5 +1,11 @@
 
-![Dialogue Logo](https://user-images.githubusercontent.com/39465461/158004039-2d6753eb-4c4a-4cd1-8c4d-57628026e0e1.png)
+<p align="center">
+  <img 
+    width="500"
+    height="500"
+    src="https://user-images.githubusercontent.com/39465461/158046869-2d4b465c-99f0-4c88-ac26-63284f153adc.png"
+  >
+</p>
 
 
 Welcome to the Dialogue wiki! Here, you can find out how to use the API. 
