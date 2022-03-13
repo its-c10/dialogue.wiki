@@ -7,8 +7,8 @@ dialogue = new Dialogue.Builder()
 			.setText("&eWhat is your age?")
 			.setType(PromptInputType.INTEGER)
 			// Code that runs when the plugin receives the input.
-			.setOnReceiveInputAction( input -> {
-				sender.sendMessage("You are " + input + " years old!");
+			.setOnReceiveInputAction( (responder, input) -> {
+				responder.sendMessage("You are " + input + " years old!");
 			})
 	)
 	// Sequence to exit the dialogue.
