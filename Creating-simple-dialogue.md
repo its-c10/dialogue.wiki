@@ -14,7 +14,7 @@ dialogue = new Dialogue.Builder()
 	// Sequence to exit the dialogue.
 	.setEscapeSequence("exit")
 	// Code that runs when the dialogue ends.
-	.setEndAction( (responder, cause) -> {
+	.setEndAction( (player, cause) -> {
 		sender.sendMessage(ChatColor.BLUE + "This message is sent when the dialogue ends!");
 	})
         .setRepeatPrompt(false)
