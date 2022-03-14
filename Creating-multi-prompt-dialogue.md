@@ -36,7 +36,7 @@ Dialogue dialogue = new Dialogue.Builder()
 				}
 			})
 	)
-	.setEndAction(cause -> {
+	.setEndAction((player, cause) -> {
 		sender.sendMessage(ChatColor.BLUE + "This message is sent when the dialogue ends!");
 	})
 	.setEscapeSequence("exit")
