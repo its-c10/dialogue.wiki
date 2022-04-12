@@ -1,4 +1,5 @@
 
+
 <p align="center">
   <img 
     width="500"
@@ -7,6 +8,8 @@
   >
 </p>
 
+*This may not be fully up to date, so I highly suggest you look at the example plugin since it's **always** updated.*
+<br><br><br>
 
 Welcome to the Dialogue wiki! Here, you can find out how to use the API. 
 
